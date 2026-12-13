@@ -1,0 +1,13 @@
+/build/
+/dataset/
+/traditional-test-*/
+*.class
+*.jar
+*.zip
+*.log
+*.env
+.idea/
+.classpath
+.project
+/data/*
+!/data/synthetic.csv

@@ -1,0 +1,2 @@
+PASS: 100 shuffled fixtures, baseline, cycles, duplicates, duration/radius, invalid inputs, repeated runs
+PASS: scenario counts, immediate/late isolation and asynchronous Swing result
